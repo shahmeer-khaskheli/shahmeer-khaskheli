@@ -1,45 +1,41 @@
-# Hi there, I'm Shahmeer Khaskheli 👋
+# Shahmeer Khaskheli
 
-> **Rust & Low-Level Systems Software Engineer**  
-> *Building Memory-Safe, Deterministic Systems & Cryptographic Infrastructure*
+**Independent Formal Verification Developer**
 
-[![Portfolio Website](https://img.shields.io/badge/Portfolio-Live_Website-007ACC?style=for-the-badge&logo=fastapi&logoColor=white)](https://systems-engineer-por-zwhh.bolt.host)
-[![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com)
-[![GitHub Profile](https://img.shields.io/badge/GitHub-shahmeer--khaskheli-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shahmeer-khaskheli)
-[![Twitter Follow](https://img.shields.io/badge/Twitter-@shahmeer__rust-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/shahmeer_rust)
+I work on formal verification, theorem proving, verified systems, and cryptographic verification.
 
----
+My work includes formalizing mathematical properties, developing verified virtual machines, and exploring proof-based approaches to system correctness. I primarily work with Lean 4, Rocq/Coq, Cubical Agda, and Rust.
 
-### 🛡️ Engineering Philosophy
-- ⚡ **Zero-Allocation Systems:** Strict execution models with zero dynamic memory allocation overhead.
-- 🔬 **Formal Verification:** Mechanized safety proofs and logic verification using Coq and Isabelle/HOL.
-- 🛡️ **Cryptographic Infrastructure:** High-assurance implementation of post-quantum cryptographic primitives.
-- 🦀 **100% Safe Rust:** Deterministic, memory-safe engineering with zero unsafe code violations.
+## Areas of Work
 
----
+- Formal verification and theorem proving
+- Mathematical formalization
+- Verified virtual machines and execution semantics
+- Cryptographic verification
+- Safe and deterministic systems
 
-### 🚀 Featured Projects
-- 🛠️️ **[MicroVeriVM](https://github.com/shahmeer-khaskheli)** — Minimal deterministic 32-bit stack VM written in Rust with formal Coq proofs.
-- 🔐 **[MiniSecure Stack](https://github.com/shahmeer-khaskheli)** — High-assurance cryptographic library implementing post-quantum algorithms.
-- ⚡ **[Verdict Kernel](https://github.com/shahmeer-khaskheli)** — High-reliability deterministic execution environment.
-- ⚙️ **[HashGuard](https://github.com/shahmeer-khaskheli)** — High-performance CLI file hashing utility written in pure Rust (BLAKE3).
+## Projects
 
----
+**zkRV32I-Lean**  
+Formal verification work involving RISC-V and Lean 4.
 
-### 💻 Core Tech Stack
-- **Languages:** Rust, Python, C/C++, Coq, Flutter/Dart
-- **Specializations:** Formal Verification, Post-Quantum Cryptography, Deterministic Virtual Machines, Linux Systems
-- **Core Tooling:** Git, Docker, Linux, VS Code
+**MicroVeriVM**  
+A deterministic virtual machine with formal verification components.
 
----
+**VeriZkVM**  
+Work toward a formally grounded virtual machine for zero-knowledge computation.
 
-### 📬 Connect With Me
+**LeanPAS**  
+Formalization and theorem-proving work in Lean.
 
-- 🌐 **Portfolio:** [systems-engineer-por-zwhh.bolt.host](https://systems-engineer-por-zwhh.bolt.host)
-- 💼 **Upwork:** [Hire Shahmeer Khaskheli on Upwork](https://www.upwork.com)
-- 🐙 **GitHub:** [@shahmeer-khaskheli](https://github.com/shahmeer-khaskheli)
-- 🐤 **Twitter / X:** [https://x.com/shahmeer2oxd (https://twitter.com/shahmeer_rust) 
-- 📧 **Email:** [Shahmeerkhaskhely8@gmail.com](mailto:Shahmeerkhaskhely8@gmail.com)
+## Technical Interests
 
----
-*Engineered for Maximum Performance & Reliability | Copyright © 2026 Shahmeer Khaskheli*
+Formal methods, programming language semantics, proof systems, cryptography, virtual machine design, and high-assurance software.
+
+## Contact
+
+GitHub: https://github.com/shahmeer-khaskheli
+
+Email: Shahmeerkhaskhely8@gmail.com
+
+Telegram: https://t.me/shahmeer_khaskheli
